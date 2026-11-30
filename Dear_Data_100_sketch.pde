@@ -1,10 +1,10 @@
 class Day
 
-String Day
-
-int: Morning;
-int: midday;
-int: afternoon;
+Day(int m, int md, int a) {
+    morning = m;
+    midday = md;
+    afternoon = a;
+  }
 
 void setup(){
   size(1000,500);
