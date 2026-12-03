@@ -16,6 +16,15 @@ void setup(){
 
 void draw(){
   background(255);
-  text("Day 1",100,100);
-  circle(100, 150, 100);
+  fill(223,85,86);
+  text("Day 1",80,90);
+  // main circle
+stroke(0);
+strokeWeight(2);
+fill(255);
+circle(130, 160, 90);
+fill(225);
+circle(130,160,60);
+fill(200);
+circle(130,160,30);
 }
