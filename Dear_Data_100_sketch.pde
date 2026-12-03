@@ -1,10 +1,14 @@
-class Day
+class Day {
+  int morning;
+  int midday;
+  int afternoon;
 
-Day(int m, int md, int a) {
+  Day(int m, int md, int a) {
     morning = m;
     midday = md;
     afternoon = a;
   }
+}
 
 void setup(){
   size(1000,500);
@@ -12,8 +16,6 @@ void setup(){
 
 void draw(){
   background(255);
-  stroke(0,100,255);
-  strokeWeight(6);
-  line(100,250,900,250);
-  text("Day 1");
+  text("Day 1",100,100);
+  circle(100, 150, 100);
 }
