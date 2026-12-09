@@ -12,9 +12,9 @@ class Day {
 
 Day[] days = new Day[34];
 
-void setup(){
-  size(1000,500);
-  
+void setup() {
+  size(1000, 500);
+
   days[0] = new Day(12,12,12);
   days[1] = new Day(20,13,11);
   days[2] = new Day(20,25,31);
@@ -49,15 +49,42 @@ void setup(){
   days[31] = new Day(18,21,16);
   days[32] = new Day(21,22,23);
   days[33] = new Day(22,16,24);
-  
-
-  
 }
 
-void draw(){
-  background(245, 242, 230);
-  
-  text("Day 1", 80, 90);
-}
+void draw() {
+  background(222, 214, 192);
 
-  
+  for (int i = 0; i < days.length; i++) {
+
+    int x = 40 + (i % 9) * 110;
+    int y = 80 + (i / 9) * 110;
+
+    fill(70);
+    text("Day " + (i + 1), x - 20, y - 35);
+
+    float total =
+      days[i].morning +
+      days[i].midday +
+      days[i].afternoon;
+
+    float outer = 50;
+
+    float middle =
+      outer * (days[i].midday + days[i].afternoon) / total;
+
+    float inner =
+      outer * days[i].afternoon / total;
+
+    stroke(65);
+    strokeWeight(1);
+
+    fill(215, 210, 200);
+    circle(x, y, outer);
+
+    fill(190, 185, 175);
+    circle(x, y, middle);
+
+    fill(160, 155, 145);
+    circle(x, y, inner);
+  }
+}
