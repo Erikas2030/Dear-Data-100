@@ -56,18 +56,18 @@ void draw() {
 
   for (int i = 0; i < days.length; i++) {
 
-    int x = 40 + (i % 9) * 110;
-    int y = 80 + (i / 9) * 110;
+    int x = 45 + (i % 9) * 115;
+    int y = 85 + (i / 9) * 115;
 
     fill(70);
-    text("Day " + (i + 1), x - 20, y - 35);
+    text("Day " + (i + 1), x - 20, y - 40);
 
     float total =
       days[i].morning +
       days[i].midday +
       days[i].afternoon;
 
-    float outer = 50;
+    float outer = 60;
 
     float middle =
       outer * (days[i].midday + days[i].afternoon) / total;
